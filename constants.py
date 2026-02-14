@@ -1,0 +1,13 @@
+#this is a file for constants that I use throughout my project
+WHITE = 255,255,255
+LIGHT_GREY = 211,211,211
+LIGHT_BLUE = 173,216,230
+GREY = 128,128,128
+BROWN = 150,75,0
+RANKS = 8
+FILES = 8
+SCREEN_WIDTH = 512
+SCREEN_HEIGHT = 640
+SQUARE_SIZE = SCREEN_WIDTH//8
+FPS = 60
+FILE_LETTERS = 'abcdefgh'
